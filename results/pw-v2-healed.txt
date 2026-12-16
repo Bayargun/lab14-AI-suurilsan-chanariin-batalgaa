@@ -1,0 +1,8 @@
+npm notice run npx
+npm notice run 'playwright' test -g self-healing
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › tests_pw/login.spec.ts:21:5 › self-healing (AI санал) — demo-v2.html (130ms)
+
+  1 passed (638ms)

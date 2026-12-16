@@ -1,0 +1,8 @@
+npm notice run npx
+npm notice run 'playwright' test -g семантик
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › tests_pw/login.spec.ts:27:5 › семантик getByRole — demo-v2.html (144ms)
+
+  1 passed (566ms)
