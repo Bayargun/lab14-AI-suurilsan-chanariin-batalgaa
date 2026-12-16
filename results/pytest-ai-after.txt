@@ -1,0 +1,38 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /home/bayargun/lab14-ai-qa/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/bayargun/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 29 items
+
+tests_ai/test_validators.py::test_email_valid_examples[bold@example.com] PASSED [  3%]
+tests_ai/test_validators.py::test_email_valid_examples[a@b.co] PASSED    [  6%]
+tests_ai/test_validators.py::test_email_valid_examples[first.last@mail.example.mn] PASSED [ 10%]
+tests_ai/test_validators.py::test_email_valid_examples[user+tag@domain.org] PASSED [ 13%]
+tests_ai/test_validators.py::test_email_requires_exactly_one_at[boldexample.com] PASSED [ 17%]
+tests_ai/test_validators.py::test_email_requires_exactly_one_at[bold@@example.com] PASSED [ 20%]
+tests_ai/test_validators.py::test_email_requires_exactly_one_at[a@b@c.com] PASSED [ 24%]
+tests_ai/test_validators.py::test_email_requires_dot_after_at[bold@example] PASSED [ 27%]
+tests_ai/test_validators.py::test_email_requires_dot_after_at[bold@localhost] PASSED [ 31%]
+tests_ai/test_validators.py::test_email_dot_only_before_at_is_not_enough PASSED [ 34%]
+tests_ai/test_validators.py::test_email_requires_nonempty_local_part PASSED [ 37%]
+tests_ai/test_validators.py::test_email_rejects_test_com_domain PASSED   [ 41%]
+tests_ai/test_validators.py::test_email_test_com_is_case_insensitive PASSED [ 44%]
+tests_ai/test_validators.py::test_email_other_domain_containing_test_is_accepted PASSED [ 48%]
+tests_ai/test_validators.py::test_email_empty_domain_label PASSED        [ 51%]
+tests_ai/test_validators.py::test_email_empty_string PASSED              [ 55%]
+tests_ai/test_validators.py::test_password_shorter_than_8_is_weak[] PASSED [ 58%]
+tests_ai/test_validators.py::test_password_shorter_than_8_is_weak[a] PASSED [ 62%]
+tests_ai/test_validators.py::test_password_shorter_than_8_is_weak[abc1234] PASSED [ 65%]
+tests_ai/test_validators.py::test_password_shorter_than_8_is_weak[1234567] PASSED [ 68%]
+tests_ai/test_validators.py::test_password_8_plus_missing_digit_or_letter_is_medium[abcdefgh] PASSED [ 72%]
+tests_ai/test_validators.py::test_password_8_plus_missing_digit_or_letter_is_medium[12345678] PASSED [ 75%]
+tests_ai/test_validators.py::test_password_8_plus_missing_digit_or_letter_is_medium[!!!!!!!!] PASSED [ 79%]
+tests_ai/test_validators.py::test_password_8_plus_missing_digit_or_letter_is_medium[abcdefg!] PASSED [ 82%]
+tests_ai/test_validators.py::test_password_8_plus_with_digit_and_letter_is_strong[abcdefg1] PASSED [ 86%]
+tests_ai/test_validators.py::test_password_8_plus_with_digit_and_letter_is_strong[1234567a] PASSED [ 89%]
+tests_ai/test_validators.py::test_password_8_plus_with_digit_and_letter_is_strong[Passw0rd!] PASSED [ 93%]
+tests_ai/test_validators.py::test_password_8_plus_with_digit_and_letter_is_strong[a1a1a1a1a1a1a1a1a1a1] PASSED [ 96%]
+tests_ai/test_validators.py::test_password_boundary_exactly_8_chars PASSED [100%]
+
+============================== 29 passed in 0.03s ==============================

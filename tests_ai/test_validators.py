@@ -64,8 +64,10 @@ def test_email_other_domain_containing_test_is_accepted():
  
  
 def test_email_empty_domain_label():
-    # "a@.com": there IS a '.' after '@', but the domain name before it is empty
-    assert is_valid_email("a@.com") is False
+    # "a@.com": there IS a '.' after '@', but the domain name before it is empty.
+    # SPEC UNCLEAR: rule 2 only requires a '.' after '@'. Decision (README, Ажил 2):
+    # follow the spec literally and do not invent a rule -> valid.
+    assert is_valid_email("a@.com") is True
  
  
 def test_email_empty_string():
