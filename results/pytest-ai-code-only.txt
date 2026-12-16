@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /home/bayargun/lab14-ai-qa/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/bayargun/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 13 items
+
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[bold@example.com-True] PASSED [  7%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[boldexample.com-False] PASSED [ 15%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[bold@test.com-False] PASSED [ 23%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[bold@mytest.com-True] PASSED [ 30%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[@example.com-True] PASSED [ 38%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[bold@@example.com-True] PASSED [ 46%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[bold@example-True] PASSED [ 53%]
+tests_ai_code_only/test_validators_code_only.py::test_is_valid_email[-False] PASSED [ 61%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[abc1234-weak] PASSED [ 69%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[abcd1234-strong] PASSED [ 76%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[abcdefgh-medium] PASSED [ 84%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[12345678-medium] PASSED [ 92%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[-weak] PASSED [100%]
+
+============================== 13 passed in 0.04s ==============================
